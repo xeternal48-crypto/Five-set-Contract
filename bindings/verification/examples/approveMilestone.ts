@@ -7,7 +7,7 @@
  * pattern to port into that backend to make milestone approvals submit real
  * on-chain transactions rather than stubs.
  *
- * This file is not imported anywhere in `scout-off-contracts` — it is a
+ * This file is not imported anywhere in `five-set-contracts` — it is a
  * reference implementation only. It builds and submits a real
  * `approve_milestone(validator_wallet, player_id, description, evidence_hash)`
  * Soroban transaction via the generated `@scoutchain/bindings-verification`
@@ -155,3 +155,4 @@ export async function approveMilestone(
 
   return { transactionId, milestoneIndex };
 }
+

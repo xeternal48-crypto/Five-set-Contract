@@ -1,4 +1,4 @@
-# Mutation testing configuration for scout-off-contracts
+# Mutation testing configuration for five-set-contracts
 # Scopes mutation testing to highest-risk payment/escrow code and shared helpers
 
 # Limit to specific crates
@@ -38,3 +38,4 @@ exclude = [
 [mutators]
 # Default mutators are appropriate for this codebase
 # cargo-mutants will apply: arithmetic, boolean, bitwise, comparison, etc.
+

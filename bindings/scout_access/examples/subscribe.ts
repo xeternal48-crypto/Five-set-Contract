@@ -8,7 +8,7 @@
  * subscription purchases and contact-unlock transactions submit real on-chain
  * state rather than stubs.
  *
- * This file is not imported anywhere in `scout-off-contracts` — it is a
+ * This file is not imported anywhere in `five-set-contracts` — it is a
  * reference implementation only. It covers the two-step scout onboarding flow
  * documented in the scout_access README:
  *
@@ -218,3 +218,4 @@ export async function payToContact(params: PayToContactParams): Promise<PayToCon
   );
   return { transactionId };
 }
+

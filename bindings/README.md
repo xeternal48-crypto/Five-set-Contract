@@ -101,10 +101,10 @@ Install from the local path:
 
 ```bash
 # from your backend or frontend repo root
-npm install file:../scout-off-contracts/bindings/registration
-npm install file:../scout-off-contracts/bindings/verification
-npm install file:../scout-off-contracts/bindings/progress
-npm install file:../scout-off-contracts/bindings/scout_access
+npm install file:../five-set-contracts/bindings/registration
+npm install file:../five-set-contracts/bindings/verification
+npm install file:../five-set-contracts/bindings/progress
+npm install file:../five-set-contracts/bindings/scout_access
 ```
 
 Or publish to a private npm registry and install by name:
@@ -207,3 +207,4 @@ bindings/*/node_modules/
 | `dist/` missing | `npm run build` not run | `cd bindings/<name> && npm run build` |
 | Stale types after contract change | Contract redeployed but bindings not regenerated | `./scripts/generate-bindings.sh testnet` then rebuild |
 | Wrong `stellar-cli` version | Local CLI does not match the pinned version | Install the pinned version in [`docs/CONTRIBUTING.md`](../docs/CONTRIBUTING.md#installing-the-pinned-stellar-cli-version) |
+

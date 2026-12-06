@@ -6,9 +6,9 @@
 #   - Has a non-empty "name" field
 #   - Has a "scripts.build" entry
 #   - Declares "@stellar/stellar-sdk" as a dependency
-#   - Has a "homepage" pointing at the scout-off-contracts repo
+#   - Has a "homepage" pointing at the five-set-contracts repo
 #   - Has a "repository" with the correct url and directory (bindings/<pkg>)
-#   - Has a "bugs" url pointing at the scout-off-contracts issues page
+#   - Has a "bugs" url pointing at the five-set-contracts issues page
 #
 # Exit codes:
 #   0 — all templates are valid
@@ -54,8 +54,8 @@ deps = {**p.get("dependencies", {}), **p.get("peerDependencies", {})}
 if "@stellar/stellar-sdk" not in deps:
     errors.append("missing '@stellar/stellar-sdk' in dependencies or peerDependencies")
 
-REPO_URL = "https://github.com/scout-off/scout-off-contracts"
-REPO_GIT_URL = "git+https://github.com/scout-off/scout-off-contracts.git"
+REPO_URL = "https://github.com/five-set/five-set-contracts"
+REPO_GIT_URL = "git+https://github.com/five-set/five-set-contracts.git"
 EXPECTED_HOMEPAGE = f"{REPO_URL}/tree/main/bindings/{pkg}#readme"
 EXPECTED_DIRECTORY = f"bindings/{pkg}"
 EXPECTED_BUGS = f"{REPO_URL}/issues"
@@ -110,3 +110,4 @@ if [[ $FAIL -ne 0 ]]; then
 else
   echo "PASS: All bindings package.json templates are valid."
 fi
+

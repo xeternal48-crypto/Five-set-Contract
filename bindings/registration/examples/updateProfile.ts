@@ -8,7 +8,7 @@
  * touching the chain, so on-chain profile updates are silently dropped after
  * IPFS pinning.
  *
- * This file is not imported anywhere in `scout-off-contracts` — it is the
+ * This file is not imported anywhere in `five-set-contracts` — it is the
  * pattern to port into `scoutchain-backend` to close that gap. It builds and
  * submits a real `update_profile(player_id, ipfs_hashes)` Soroban transaction
  * via the generated `@scoutchain/bindings-registration` client and returns
@@ -117,3 +117,4 @@ export async function updateProfile(params: UpdateProfileParams): Promise<Update
 
   return { transactionId, metadataUri };
 }
+

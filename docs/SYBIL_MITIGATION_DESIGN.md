@@ -217,9 +217,9 @@ Per ai.md and standard microservice patterns:
 
 | Component | Repo | Owner | Responsibility |
 |-----------|------|-------|-----------------|
-| On-chain verified-tier gating | this repo | @scout-off | Reject Pro subscriptions for unverified scouts via contract enforcement |
+| On-chain verified-tier gating | this repo | @five-set | Reject Pro subscriptions for unverified scouts via contract enforcement |
 | Off-chain KYC gate | frontend/backend | @frontend-team | Prevent UI submission of `register_scout` calls from unverified identities |
-| Scout identity verification (admin) | this repo | @scout-off | Admin `verify_scout` function to mark scouts as verified |
+| Scout identity verification (admin) | this repo | @five-set | Admin `verify_scout` function to mark scouts as verified |
 | KYC service (identity provider) | external | e.g., Stripe, Onfido | Provide proof-of-personhood, document verification, etc. |
 | Wallet tracking (if any) | frontend/backend | @frontend-team | Optional: maintain off-chain ledger of identity → wallet mappings for audit trails |
 
@@ -280,3 +280,4 @@ Per ai.md and standard microservice patterns:
 - An attacker with resources can still obtain multiple verified identities off-chain and register multiple Pro wallets, but at significantly higher cost and friction.
 - Elite tier remains an attractive alternative (0.7 XLM unlimited vs. 0.9 XLM for 3 Pro wallets).
 - Truly robust defense requires backend/frontend buy-in to implement identity-binding KYC.
+

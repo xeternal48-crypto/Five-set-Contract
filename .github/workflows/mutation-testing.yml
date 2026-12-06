@@ -1,4 +1,4 @@
-# Mutation testing workflow for scout-off-contracts
+# Mutation testing workflow for five-set-contracts
 # Runs cargo-mutants on highest-risk payment/escrow code and shared helpers
 name: Mutation Testing
 
@@ -106,3 +106,4 @@ jobs:
           #   echo "Error: Missed mutant count ($CURRENT_MISSED) exceeds baseline ($BASELINE_MISSED)"
           #   exit 1
           # fi
+

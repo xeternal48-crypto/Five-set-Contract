@@ -8,7 +8,7 @@
     "scoutchain",
     "sdk"
   ],
-  "homepage": "https://github.com/GoodnessJohn/scout-off-contracts",
+  "homepage": "https://github.com/GoodnessJohn/five-set-contracts",
   "license": "MIT",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -52,3 +52,4 @@
     "@stellar/stellar-sdk": "^13.0.0"
   }
 }
+

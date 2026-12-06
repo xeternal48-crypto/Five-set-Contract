@@ -56,7 +56,7 @@ fi
 echo "==> Using workspace version $WORKSPACE_VERSION for bindings packages (from Cargo.toml)"
 
 # Canonical repository metadata for the published bindings packages.
-REPO_URL="https://github.com/scout-off/scout-off-contracts"
+REPO_URL="https://github.com/five-set/five-set-contracts"
 REPO_GIT_URL="git+${REPO_URL}.git"
 REPO_ISSUES_URL="${REPO_URL}/issues"
 
@@ -268,3 +268,4 @@ done
 
 echo ""
 echo "==> All bindings generated. Publish or link them into backend/frontend."
+

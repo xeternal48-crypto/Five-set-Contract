@@ -1,6 +1,6 @@
 # Mutation Testing
 
-This document describes the mutation testing setup for the scout-off-contracts workspace, including the baseline results and procedures for running and maintaining mutation tests.
+This document describes the mutation testing setup for the five-set-contracts workspace, including the baseline results and procedures for running and maintaining mutation tests.
 
 ## Overview
 
@@ -188,3 +188,4 @@ Investigate and fix the regression before merging changes that increase the miss
 - [cargo-mutants documentation](https://github.com/sourcefrog/cargo-mutants)
 - [Mutation testing Wikipedia](https://en.wikipedia.org/wiki/Mutation_testing)
 - Issue: *Add mutation testing for highest-risk code*
+

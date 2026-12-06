@@ -4065,7 +4065,7 @@ event data so off-chain indexers can record the event. Returns
 
 This resolves the open item in `docs/FEE_CONFIG_PROPOSAL_DESIGN.md` that
 previously marked cancellation as future work. See
-[#1178](https://github.com/scout-off/scout-off-contracts/issues/1178).
+[#1178](https://github.com/five-set/five-set-contracts/issues/1178).
 
 | | |
 |---|---|
@@ -6202,3 +6202,4 @@ unknown wallets. scout_access re-checks it for Pro/Elite contact, trial offers
 and renewal.
 
 # END OF DOCS CONTRACT_REFERENCE.md — all sections, TOC entries, and Design Discussion items are complete and resolved.
+

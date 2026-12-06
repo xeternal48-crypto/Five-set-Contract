@@ -1,7 +1,7 @@
 # ScoutChain
 
-[![Soroban Contract CI](https://github.com/scout-off/scout-off-contracts/actions/workflows/contract-ci.yml/badge.svg)](https://github.com/scout-off/scout-off-contracts/actions/workflows/contract-ci.yml)
-[![CI](https://github.com/scout-off/scout-off-contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/scout-off/scout-off-contracts/actions/workflows/ci.yml)
+[![Soroban Contract CI](https://github.com/five-set/five-set-contracts/actions/workflows/contract-ci.yml/badge.svg)](https://github.com/five-set/five-set-contracts/actions/workflows/contract-ci.yml)
+[![CI](https://github.com/five-set/five-set-contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/five-set/five-set-contracts/actions/workflows/ci.yml)
 
 Core Soroban (Rust) smart contracts powering the Scouting Platform on the Stellar network. Manages decentralized talent identities, maps tamper-proof progress metrics, handles validator verification signatures, and governs scout platform access.
 
@@ -369,7 +369,7 @@ sequenceDiagram
 ## Repository Structure
 
 ```
-scout-off-contracts/
+five-set-contracts/
 ├── contracts/
 │   ├── registration/       # Player & scout on-chain identity
 │   ├── verification/       # Validator registry & milestone approvals
@@ -961,7 +961,7 @@ MIT
 
 ## Support
 
-- GitHub Issues: [Create an issue](https://github.com/scout-off/scout-off-contracts/issues)
+- GitHub Issues: [Create an issue](https://github.com/five-set/five-set-contracts/issues)
 - **Security Reports**: See [SECURITY.md](SECURITY.md) for our security policy and private vulnerability reporting process
 - Stellar Discord: https://discord.gg/stellar
 - Stellar Developers: https://developers.stellar.org
@@ -1027,3 +1027,4 @@ Quick checklist:
 ## Wallet login (SEP-10)
 
 Wallets discover the server key and auth endpoint at /.well-known/stellar.toml, request a challenge with GET /auth, and submit the signed challenge with POST /auth. Multisig accounts are verified against their medium threshold, and client_domain wallet attribution is supported. Full flow, error codes and config: [docs/SEP10_WALLET_LOGIN.md](docs/SEP10_WALLET_LOGIN.md).
+

@@ -2,7 +2,7 @@
 
 > **Last reviewed:** 2026-08-30
 > **Contract version:** see `version()` on each deployed contract
-> **Repo root:** `scout-off-contracts/`
+> **Repo root:** `five-set-contracts/`
 >
 > This document is kept in sync with the live `#[contractimpl]` signatures. If
 > you spot a discrepancy, open an issue referencing this file and the affected
@@ -862,3 +862,4 @@ When the progress contract is not wired, a `progress_contract_not_set` event is 
 
 > **⚠️ Verify `log_trial_offer` behavior against the live contract before integrating.**
 > The documented two-step flow (`log_trial_offer` → `confirm_trial_offer`) and level-advancement mechanics in this file reflect the contract's *intended* behavior at the time of writing. However, on-chain behavior is the ultimate source of truth. Before building any integration that depends on trial offers, **call `log_trial_offer` on the target network (testnet/mainnet) with a test scout account and inspect the resulting transaction: confirm the offer is recorded, the fee is escrowed, and no level advancement occurs until `confirm_trial_offer` is called by the player.** Cross-reference the emitted `trial_offer_logged` event and the progress contract's state against this document. If the live contract diverges from the docs, the live contract wins — file an issue to update the docs, but code to the live behavior.
+
